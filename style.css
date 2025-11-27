@@ -1,0 +1,39 @@
+body {
+    background-color: #ffffff;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.avatar {
+    width: 120px;
+    border-radius: 50%;
+    border: 3px solid #ff0000;
+}
+
+.btn {
+    display: block;
+    background-color: #16213e;
+    color: rgb(255, 0, 0);
+    padding: 15px;
+    margin: 10px 0;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #aece0b;
+    transform: scale(1.02);
+}
+
+/* DESAFIO: Estilize o botão especial */
+.destaque {
+    color: red;
+}
