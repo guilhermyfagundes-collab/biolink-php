@@ -7,8 +7,8 @@
     "Objeto" => "https://72334.cdn.simplo7.net/static/72334/sku/pesca-carretilhas-carretilha-de-pesca-shimano-curado-bfs-xg-8-rolamentos-8-2-1-esq-dir-1664148341798.png" ,
     "Música do Momento" => "https://youtu.be/2LQSFLTiwS8?si=eESvBGwN1z5U8I8A"
     ];
-    $bio = "Eu me chamo Guilhermy e sonho em ter uma Africa Twin.";
-    $imagem = "https://i.pinimg.com/1200x/b7/f7/f1/b7f7f18a0a70aeb216b11a400394bc87.jpg"
+    $bio = "Eu me chamo Guilhermy e sonho em ter uma Africa Twin, e eu amo minha namorada.";
+    $imagem = "Africa twin.png"
 ?>
    <!DOCTYPE html>
 <html lang="pt-br">
@@ -20,7 +20,7 @@
 </head>
 <body>
     <div class="container">
-        <img width=300, height=310, src="<?php echo $imagem; ?>" alt="Foto de Perfil" class="avatar">
+        <img width=250, height=150, src="<?php echo $imagem; ?>" alt="Foto de Perfil" class="avatar">
         <h1> <?php echo $nome; ?> </h1>
         <p> <?php echo $bio; ?> </p>
         <div class="lista-links"></div>
@@ -37,6 +37,9 @@
                       </a>";
             }
             ?>
+            <div class="area-contato">
+            <a href="contato.php" class="btn-msg">📧 Mandar Mensagem</a>
+        </div>
     </div>
 </body>
 </html>

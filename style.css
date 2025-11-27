@@ -1,5 +1,5 @@
 body {
-    background-color: #ffffff;
+    background-color: #0026ff;
     color: #000000;
     font-family: Arial, sans-serif;
     text-align: center;
@@ -29,11 +29,89 @@ body {
 }
 
 .btn:hover {
-    background-color: #aece0b;
+    background-color: #989898;
     transform: scale(1.02);
 }
 
 /* DESAFIO: Estilize o botão especial */
 .destaque {
     color: red;
+}
+.area-contato {
+    margin-top: 30px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.btn-msg {
+    display: inline-block;
+    background-color: #ff002b;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-msg:hover {
+    background-color: #ff2e63;
+    transform: scale(1.1);
+}
+
+.campo-texto {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+form button {
+    width: 95%;
+    padding: 12px;
+    margin-top: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #00ff88;
+    color: #003311;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+form button:hover {
+    opacity: 0.8;
+}
+
+.btn-voltar {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 8px 20px;
+    border: 1px solid rgba(255,255,255, 0.5);
+    color: rgba(38, 241, 177, 0.8);
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover {
+    background-color: rgb(5, 255, 43);
+    color: rgb(70, 66, 66);
+    border-color: rgb(199, 3, 3);
+}
+
+.erro {
+    color: #ff4444;
+    background: #330000;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.sucesso {
+    color: #00ff88;
+    background: #05752a;
+    padding: 10px;
+    border-radius: 5px;
 }
